@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+           targetNamespace="http://www.example.com/cliente"
+           xmlns:tns="http://www.example.com/cliente"
+           elementFormDefault="qualified">
+
+    <xs:element name="cliente">
+        <xs:annotation>
+            <xs:documentation>
+                Elemento raiz que representa um cliente.
+            </xs:documentation>
+        </xs:annotation>
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="id" type="xs:long">
+                    <xs:annotation>
+                        <xs:documentation>
+                            Identificador único do cliente.
+                        </xs:documentation>
+                    </xs:annotation>
+                </xs:element>
+                <xs:element name="nome" type="xs:string">
+                    <xs:annotation>
+                        <xs:documentation>
+                            Nome completo do cliente.
+                        </xs:documentation>
+                    </xs:annotation>
+                </xs:element>
+                <xs:element name="dataNascimento" type="xs:date" minOccurs="0">
+                    <xs:annotation>
+                        <xs:documentation>
+                            Data de nascimento do cliente (opcional).
+                        </xs:documentation>
+                    </xs:annotation>
+                </xs:element>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+</xs:schema>
